@@ -23,7 +23,6 @@ ChartJS.register(
 );
 
 export default function App() {
-
   const revenueData = {
     labels: ["Jan", "Feb", "Mar", "Apr", "May", "Jun"],
     datasets: [
@@ -51,13 +50,11 @@ export default function App() {
 
       {/* Sidebar */}
       <aside className="w-72 bg-slate-900 text-white p-6">
-
         <h1 className="text-3xl font-bold mb-10">
           PM Clarity
         </h1>
 
         <nav className="space-y-4">
-
           <div className="bg-blue-600 rounded-xl p-4">
             Dashboard
           </div>
@@ -81,15 +78,9 @@ export default function App() {
           <div className="hover:bg-slate-800 rounded-xl p-4 cursor-pointer">
             Delay Escalations
           </div>
-
-          <div className="hover:bg-slate-800 rounded-xl p-4 cursor-pointer">
-            Reports
-          </div>
-
         </nav>
 
         <div className="mt-16 bg-slate-800 rounded-2xl p-5">
-
           <h3 className="font-semibold mb-2">
             Portfolio Summary
           </h3>
@@ -105,12 +96,10 @@ export default function App() {
           <p className="text-red-400 text-sm">
             13 Delayed
           </p>
-
         </div>
-
       </aside>
 
-      {/* Main Content */}
+      {/* Main */}
       <main className="flex-1 p-8">
 
         {/* Header */}
@@ -126,21 +115,13 @@ export default function App() {
             </p>
           </div>
 
-          <div className="flex gap-3">
-
-            <button className="bg-white shadow-lg rounded-2xl px-5 py-3">
-              Export Excel
-            </button>
-
-            <button className="bg-blue-600 text-white shadow-lg rounded-2xl px-5 py-3">
-              Generate Report
-            </button>
-
-          </div>
+          <button className="bg-blue-600 text-white shadow-lg rounded-2xl px-5 py-3">
+            Generate Report
+          </button>
 
         </div>
 
-        {/* KPI Cards */}
+        {/* KPI */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-8">
 
           <div className="bg-white rounded-3xl p-6 shadow-lg">
@@ -150,7 +131,9 @@ export default function App() {
 
           <div className="bg-white rounded-3xl p-6 shadow-lg">
             <p className="text-slate-500">Revenue Forecast</p>
-            <h3 className="text-5xl font-bold mt-3">₹85Cr</h3>
+            <h3 className="text-5xl font-bold mt-3">
+              ₹85Cr
+            </h3>
           </div>
 
           <div className="bg-white rounded-3xl p-6 shadow-lg">
@@ -173,115 +156,75 @@ export default function App() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-8">
 
           <div className="bg-white rounded-3xl p-6 shadow-lg">
-
             <h3 className="text-2xl font-bold mb-5">
               Revenue Trend
             </h3>
 
             <Line data={revenueData} />
-
           </div>
 
           <div className="bg-white rounded-3xl p-6 shadow-lg">
-
             <h3 className="text-2xl font-bold mb-5">
               Portfolio Distribution
             </h3>
 
             <Doughnut data={portfolioData} />
-
           </div>
 
         </div>
 
         {/* Table */}
-        <div className="bg-white rounded-3xl p-6 shadow-lg overflow-auto">
+        <div className="bg-white rounded-3xl p-6 shadow-lg mb-8 overflow-auto">
 
-          <div className="flex justify-between items-center mb-6">
-
-            <h3 className="text-2xl font-bold">
-              Project Governance Table
-            </h3>
-
-            <div className="flex gap-3">
-
-              <button className="border rounded-xl px-4 py-2">
-                Kanban
-              </button>
-
-              <button className="border rounded-xl px-4 py-2">
-                Gantt
-              </button>
-
-            </div>
-
-          </div>
+          <h3 className="text-2xl font-bold mb-5">
+            Project Governance Table
+          </h3>
 
           <table className="w-full">
 
             <thead>
-
               <tr className="bg-slate-100 text-left">
-
                 <th className="p-4">Code</th>
                 <th className="p-4">Project</th>
                 <th className="p-4">Client</th>
                 <th className="p-4">Market</th>
                 <th className="p-4">Budget</th>
                 <th className="p-4">Status</th>
-
               </tr>
-
             </thead>
 
             <tbody>
 
               <tr className="border-b">
-
                 <td className="p-4">FFS-101</td>
-
                 <td className="p-4 font-semibold">
                   Apalutamide Tablets
                 </td>
-
                 <td className="p-4">ABC Pharma</td>
-
                 <td className="p-4">US</td>
-
                 <td className="p-4">₹4.5Cr</td>
 
                 <td className="p-4">
-
                   <span className="bg-green-100 text-green-700 rounded-full px-4 py-2">
                     On Track
                   </span>
-
                 </td>
-
               </tr>
 
               <tr className="border-b">
-
                 <td className="p-4">IP-202</td>
-
                 <td className="p-4 font-semibold">
                   Ruxolitinib
                 </td>
-
                 <td className="p-4">XYZ Labs</td>
-
                 <td className="p-4">EU</td>
-
                 <td className="p-4">₹6.2Cr</td>
 
                 <td className="p-4">
-
                   <span className="bg-red-100 text-red-700 rounded-full px-4 py-2">
                     Delayed
                   </span>
-
                 </td>
-
               </tr>
 
             </tbody>
@@ -290,10 +233,9 @@ export default function App() {
 
         </div>
 
-        {/* Bottom Section */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mt-8">
+        {/* Bottom */}
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
 
-          {/* Delay Matrix */}
           <div className="bg-white rounded-3xl p-6 shadow-lg">
 
             <h3 className="text-2xl font-bold mb-5">
@@ -346,67 +288,39 @@ export default function App() {
 
           </div>
 
-          {/* Features */}
           <div className="bg-slate-900 text-white rounded-3xl p-6 shadow-lg">
 
             <h3 className="text-2xl font-bold mb-5">
               Key Features Included
             </h3>
 
-            <div className="grid grid-cols-2 gap-4">
+            <div className="space-y-3 text-slate-300">
 
-              <div className="bg-slate-800 rounded-2xl p-4">
+              <p>
+                • Portfolio visibility & escalation tracking
+              </p>
 
-                <h4 className="font-semibold mb-2">
-                  Governance
-                </h4>
+              <p>
+                • Budget vs actual monitoring
+              </p>
 
-                <p className="text-slate-400 text-sm">
-                  Portfolio visibility & escalation tracking
-                </p>
+              <p>
+                • Milestones & dependencies
+              </p>
 
-              </div>
-
-              <div className="bg-slate-800 rounded-2xl p-4">
-
-                <h4 className="font-semibold mb-2">
-                  Finance
-                </h4>
-
-                <p className="text-slate-400 text-sm">
-                  Budget vs actual monitoring
-                </p>
-
-              </div>
-
-              <div className="bg-slate-800 rounded-2xl p-4">
-
-                <h4 className="font-semibold mb-2">
-                  Planning
-                </h4>
-
-                <p className="text-slate-400 text-sm">
-                  Milestones & dependencies
-                </p>
-
-              </div>
-
-              <div className="bg-slate-800 rounded-2xl p-4">
-
-                <h4 className="font-semibold mb-2">
-                  Reporting
-                </h4>
-
-                <p className="text-slate-400 text-sm">
-                  Excel/PDF exports
-                </p>
-
-              </div>
+              <p>
+                • Excel/PDF exports
+              </p>
 
             </div>
 
           </div>
 
+        </div>
+
+        {/* Footer */}
+        <div className="mt-10 text-center text-slate-500 text-sm">
+          Designed By <span className="font-semibold">Surya Alluri</span>
         </div>
 
       </main>
